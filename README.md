@@ -51,9 +51,7 @@
 <h2>◷ Recent activity</h2>
 
 <!-- ACTIVITY:START -->
-<ul>
-<li><sub>2026-11-07</sub> · 收藏项目 · <a href="https://github.com/GenielabsOpenSource/spine-animation-ai">GenielabsOpenSource/spine-animation-ai</a></li>
-</ul>
+<p>近期暂无公开动态。</p>
 <!-- ACTIVITY:END -->
 
 <!-- 每天北京时间 08:00 自动更新以上两个区域；数据不变时不提交。

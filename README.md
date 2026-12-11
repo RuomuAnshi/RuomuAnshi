@@ -52,10 +52,12 @@
 
 <!-- ACTIVITY:START -->
 <ul>
+<li><sub>2026-12-09</sub> · 推送代码 · <a href="https://github.com/RuomuAnshi/awesome-dsh-trading">RuomuAnshi/awesome-dsh-trading</a></li>
+<li><sub>2026-12-09</sub> · 推送代码 · <a href="https://github.com/RuomuAnshi/awesome-dsh-trading">RuomuAnshi/awesome-dsh-trading</a></li>
+<li><sub>2026-12-09</sub> · 创建仓库或分支 · <a href="https://github.com/RuomuAnshi/awesome-dsh-trading">RuomuAnshi/awesome-dsh-trading</a></li>
 <li><sub>2026-12-10</sub> · Fork 项目 · <a href="https://github.com/Misakago/langcore-live2d-studio">Misakago/langcore-live2d-studio</a></li>
 <li><sub>2026-12-10</sub> · 收藏项目 · <a href="https://github.com/Misakago/langcore-live2d-studio">Misakago/langcore-live2d-studio</a></li>
 <li><sub>2026-12-09</sub> · 推送代码 · <a href="https://github.com/RuomuAnshi/awesome-dsh-trading">RuomuAnshi/awesome-dsh-trading</a></li>
-<li><sub>2026-12-09</sub> · 收藏项目 · <a href="https://github.com/RitOnchain/awesome-claude-trading">RitOnchain/awesome-claude-trading</a></li>
 </ul>
 <!-- ACTIVITY:END -->
 
